@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+/* Add Button */
+.add-btn {
+  padding: 12px 24px;
+  border: none;
+  background-color: #ffffff;
+  color: #1e3c72;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background-color: #dfe9f3;
+}
+
+/* Payroll Card */
+.card {
+  width: 350px;
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.logo {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border-radius: 50%;
+}
+
+.card h2 {
+  margin-bottom: 20px;
+  color: #1e3c72;
+}
+
+.details p {
+  margin: 12px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.details span {
+  font-weight: bold;
+}
+
+.net {
+  margin-top: 18px;
+  font-size: 20px;
+  color: green;
+  font-weight: bold;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  width: 90%;
+  max-width: 400px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  animation: popup 0.3s ease;
+}
+
+.modal h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #1e3c72;
+}
+
+.modal input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.modal-buttons button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.modal-buttons button[type="submit"] {
+  background-color: #1e3c72;
+  color: white;
+}
+
+.close-btn {
+  background-color: crimson;
+  color: white;
+}
+
+.modal-buttons button:hover {
+  opacity: 0.9;
+}
+
+/* Animation */
+@keyframes popup {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .card {
+    width: 90%;
+  }
+
+  .modal {
+    width: 95%;
+  }
+}
+
+@media (max-width: 425px) {
+  .details p {
+    font-size: 14px;
+  }
+
+  .net {
+    font-size: 18px;
+  }
+
+  .add-btn {
+    width: 100%;
+  }
+}
